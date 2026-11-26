@@ -1,0 +1,7 @@
+{
+  "appId": "com.emerald.habits",
+  "appName": "Emerald Habits",
+  "webDir": "www",
+  "backgroundColor": "#050706",
+  "android": { "allowMixedContent": false }
+}
